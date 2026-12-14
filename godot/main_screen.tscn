@@ -1,4 +1,4 @@
-[gd_scene load_steps=34 format=3 uid="uid://b1pk005at7x26"]
+[gd_scene format=3 uid="uid://b1pk005at7x26"]
 
 [ext_resource type="Theme" uid="uid://bki1nuccpiu3o" path="res://wb_theme.tres" id="1"]
 [ext_resource type="Script" uid="uid://rbmcgn3hetrs" path="res://main_screen.gd" id="2"]
@@ -31,6 +31,15 @@ shadow_offset = Vector2(0, 4)
 
 [sub_resource type="FontFile" id="5"]
 fallbacks = Array[Font]([ExtResource("6")])
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -418,6 +427,15 @@ cache/0/20/0/scale = 1.0
 
 [sub_resource type="FontFile" id="6"]
 fallbacks = Array[Font]([ExtResource("6")])
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -435,6 +453,15 @@ bg_color = Color(1, 1, 1, 1)
 
 [sub_resource type="FontFile" id="9"]
 fallbacks = Array[Font]([ExtResource("5")])
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -812,6 +839,15 @@ cache/0/17/0/kerning_overrides/17/0 = Vector2(0, 0)
 
 [sub_resource type="FontFile" id="12"]
 fallbacks = Array[Font]([ExtResource("5")])
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -1204,10 +1240,10 @@ corner_radius_top_right = 20
 corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
 
-[node name="AppWindow" type="CanvasLayer"]
+[node name="AppWindow" type="CanvasLayer" unique_id=1548006882]
 script = ExtResource("2")
 
-[node name="Background" type="Panel" parent="."]
+[node name="Background" type="Panel" parent="." unique_id=1427686240]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -1216,15 +1252,15 @@ grow_vertical = 2
 theme = ExtResource("1")
 theme_override_styles/panel = SubResource("2")
 
-[node name="HTTPRequest" type="HTTPRequest" parent="."]
+[node name="HTTPRequest" type="HTTPRequest" parent="." unique_id=1775805506]
 unique_name_in_owner = true
 
-[node name="HTTPRequest2" type="HTTPRequest" parent="."]
+[node name="HTTPRequest2" type="HTTPRequest" parent="." unique_id=433340760]
 unique_name_in_owner = true
 
-[node name="StartScreen" type="CanvasLayer" parent="."]
+[node name="StartScreen" type="CanvasLayer" parent="." unique_id=616082995]
 
-[node name="InstructionPanel" type="Panel" parent="StartScreen"]
+[node name="InstructionPanel" type="Panel" parent="StartScreen" unique_id=1962600362]
 unique_name_in_owner = true
 visible = false
 anchors_preset = 8
@@ -1240,7 +1276,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("1")
 
-[node name="MinuteBox" type="HBoxContainer" parent="StartScreen/InstructionPanel"]
+[node name="MinuteBox" type="HBoxContainer" parent="StartScreen/InstructionPanel" unique_id=1159516396]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1254,24 +1290,24 @@ offset_bottom = -124.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MinuteMinus" type="Button" parent="StartScreen/InstructionPanel/MinuteBox"]
+[node name="MinuteMinus" type="Button" parent="StartScreen/InstructionPanel/MinuteBox" unique_id=839113031]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "-"
 
-[node name="MinuteLabel" type="Label" parent="StartScreen/InstructionPanel/MinuteBox"]
+[node name="MinuteLabel" type="Label" parent="StartScreen/InstructionPanel/MinuteBox" unique_id=1651396052]
 layout_mode = 2
 theme = ExtResource("1")
 text = "1"
 
-[node name="MinutePlus" type="Button" parent="StartScreen/InstructionPanel/MinuteBox"]
+[node name="MinutePlus" type="Button" parent="StartScreen/InstructionPanel/MinuteBox" unique_id=1325006994]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "+"
 
-[node name="MinuteExplanation" type="Label" parent="StartScreen/InstructionPanel"]
+[node name="MinuteExplanation" type="Label" parent="StartScreen/InstructionPanel" unique_id=1119743300]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1288,7 +1324,7 @@ theme = ExtResource("1")
 text = "INSTR_OBS"
 horizontal_alignment = 1
 
-[node name="ObservationItemsTitle" type="Label" parent="StartScreen/InstructionPanel"]
+[node name="ObservationItemsTitle" type="Label" parent="StartScreen/InstructionPanel" unique_id=293867040]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1307,7 +1343,7 @@ theme_override_font_sizes/font_size = 20
 text = "OBS_ITEMS"
 horizontal_alignment = 1
 
-[node name="BottomButtons" type="HBoxContainer" parent="StartScreen/InstructionPanel"]
+[node name="BottomButtons" type="HBoxContainer" parent="StartScreen/InstructionPanel" unique_id=1904550950]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1321,25 +1357,25 @@ offset_bottom = 261.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ChangeItems" type="Button" parent="StartScreen/InstructionPanel/BottomButtons"]
+[node name="ChangeItems" type="Button" parent="StartScreen/InstructionPanel/BottomButtons" unique_id=1709843158]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "BUT_EDIT_ITM"
 
-[node name="PupilName" type="Button" parent="StartScreen/InstructionPanel/BottomButtons"]
+[node name="PupilName" type="Button" parent="StartScreen/InstructionPanel/BottomButtons" unique_id=1810166237]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "BUT_EDIT_NM"
 
-[node name="Start" type="Button" parent="StartScreen/InstructionPanel/BottomButtons"]
+[node name="Start" type="Button" parent="StartScreen/InstructionPanel/BottomButtons" unique_id=1090257530]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "BUT_STRT"
 
-[node name="GridObservations" type="GridContainer" parent="StartScreen/InstructionPanel"]
+[node name="GridObservations" type="GridContainer" parent="StartScreen/InstructionPanel" unique_id=1395958801]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1354,57 +1390,57 @@ grow_horizontal = 2
 grow_vertical = 2
 columns = 4
 
-[node name="Nothing" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="Nothing" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1223439072]
 layout_mode = 2
 theme = ExtResource("1")
 text = " "
 
-[node name="AcronymLabel" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="AcronymLabel" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=766941968]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 theme_override_fonts/font = ExtResource("6")
 text = "ACR"
 
-[node name="DescriptorLabel" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="DescriptorLabel" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=516260807]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 theme_override_fonts/font = ExtResource("6")
 text = "DESC"
 
-[node name="ExplanationLabel" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="ExplanationLabel" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=508358942]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 theme_override_fonts/font = ExtResource("6")
 text = "EXP"
 
-[node name="Empty" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="Empty" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1604798870]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "  "
 
-[node name="Empty2" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="Empty2" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1400791991]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "  "
 
-[node name="Empty3" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="Empty3" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1778848680]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "  "
 
-[node name="Empty4" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="Empty4" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=147376840]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "  "
 
-[node name="KeyOne" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="KeyOne" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations" unique_id=153623841]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1412,25 +1448,25 @@ texture_normal = ExtResource("7_sqqhh")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="1Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="1Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=148965867]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "OnT"
 
-[node name="1Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="1Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=2110368363]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "On Task"
 
-[node name="1Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="1Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1534182492]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "The pupil is on task"
 
-[node name="KeyTwo" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="KeyTwo" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1473257766]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1438,25 +1474,25 @@ texture_normal = ExtResource("8_sqqhh")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="2Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="2Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=2051616445]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Loo"
 
-[node name="2Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="2Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=43365159]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Looking"
 
-[node name="2Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="2Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1688704261]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = " The pupil is looking around in a distracted manner or is staring into the distance"
 
-[node name="KeyThree" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="KeyThree" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations" unique_id=895769950]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1464,25 +1500,25 @@ texture_normal = ExtResource("9_qx06n")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="3Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="3Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1294421428]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Dis"
 
-[node name="3Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="3Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=231427539]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Distracting"
 
-[node name="3Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="3Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=778980343]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "The pupil is distracting other pupils or talking to them"
 
-[node name="KeyFour" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="KeyFour" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1669219919]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1490,25 +1526,25 @@ texture_normal = ExtResource("10_q556m")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="4Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="4Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=10792465]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Wal"
 
-[node name="4Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="4Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=648325540]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Walking"
 
-[node name="4Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="4Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1208118458]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "The pupil is walking through the class"
 
-[node name="KeyFive" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="KeyFive" type="TextureButton" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1165574698]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1516,25 +1552,25 @@ texture_normal = ExtResource("11_0dp34")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="5Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="5Acronym" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1299836347]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Oth"
 
-[node name="5Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="5Item" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=577389638]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Other"
 
-[node name="5Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations"]
+[node name="5Explanation" type="Label" parent="StartScreen/InstructionPanel/GridObservations" unique_id=1122094366]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "The pupil is otherwise distracted and not on task"
 
-[node name="NameChangePanel" type="Panel" parent="StartScreen"]
+[node name="NameChangePanel" type="Panel" parent="StartScreen" unique_id=983378769]
 unique_name_in_owner = true
 visible = false
 anchors_preset = 8
@@ -1548,7 +1584,7 @@ offset_right = 640.0
 offset_bottom = 359.0
 theme_override_styles/panel = SubResource("1")
 
-[node name="NameContainer" type="VBoxContainer" parent="StartScreen/NameChangePanel"]
+[node name="NameContainer" type="VBoxContainer" parent="StartScreen/NameChangePanel" unique_id=955075295]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1562,51 +1598,51 @@ offset_bottom = 237.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ObservedNameLabel" type="Label" parent="StartScreen/NameChangePanel/NameContainer"]
+[node name="ObservedNameLabel" type="Label" parent="StartScreen/NameChangePanel/NameContainer" unique_id=757729367]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "WHO"
 
-[node name="WarningLabel" type="Label" parent="StartScreen/NameChangePanel/NameContainer"]
+[node name="WarningLabel" type="Label" parent="StartScreen/NameChangePanel/NameContainer" unique_id=865933836]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "COMPLETE"
 
-[node name="NameLine" type="LineEdit" parent="StartScreen/NameChangePanel/NameContainer"]
+[node name="NameLine" type="LineEdit" parent="StartScreen/NameChangePanel/NameContainer" unique_id=809405980]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 
-[node name="ObserverName" type="Label" parent="StartScreen/NameChangePanel/NameContainer"]
+[node name="ObserverName" type="Label" parent="StartScreen/NameChangePanel/NameContainer" unique_id=211856029]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "YOU"
 
-[node name="ObserverLine" type="LineEdit" parent="StartScreen/NameChangePanel/NameContainer"]
+[node name="ObserverLine" type="LineEdit" parent="StartScreen/NameChangePanel/NameContainer" unique_id=1886157176]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 
-[node name="ObserverName2" type="Label" parent="StartScreen/NameChangePanel/NameContainer"]
+[node name="ObserverName2" type="Label" parent="StartScreen/NameChangePanel/NameContainer" unique_id=529729632]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "LESSON"
 
-[node name="ObservedActivity" type="LineEdit" parent="StartScreen/NameChangePanel/NameContainer"]
+[node name="ObservedActivity" type="LineEdit" parent="StartScreen/NameChangePanel/NameContainer" unique_id=1855612139]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 
-[node name="OkButton" type="Button" parent="StartScreen/NameChangePanel/NameContainer"]
+[node name="OkButton" type="Button" parent="StartScreen/NameChangePanel/NameContainer" unique_id=1120421325]
 layout_mode = 2
 theme = ExtResource("1")
 text = "OK"
 
-[node name="UpdatePanel" type="Panel" parent="StartScreen"]
+[node name="UpdatePanel" type="Panel" parent="StartScreen" unique_id=1765054724]
 unique_name_in_owner = true
 anchors_preset = 8
 anchor_left = 0.5
@@ -1619,7 +1655,7 @@ offset_right = 640.0
 offset_bottom = 359.0
 theme_override_styles/panel = SubResource("1")
 
-[node name="Update" type="Label" parent="StartScreen/UpdatePanel"]
+[node name="Update" type="Label" parent="StartScreen/UpdatePanel" unique_id=962081364]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1637,7 +1673,7 @@ theme_override_fonts/font = SubResource("6")
 text = "UPD_TITLE"
 horizontal_alignment = 1
 
-[node name="BottomButtons" type="HBoxContainer" parent="StartScreen/UpdatePanel"]
+[node name="BottomButtons" type="HBoxContainer" parent="StartScreen/UpdatePanel" unique_id=1735502645]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1651,20 +1687,20 @@ offset_bottom = 240.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="GoToUpdate" type="Button" parent="StartScreen/UpdatePanel/BottomButtons"]
+[node name="GoToUpdate" type="Button" parent="StartScreen/UpdatePanel/BottomButtons" unique_id=1441612079]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "BUT_DWNLD"
 
-[node name="IgnoreUpdate" type="Button" parent="StartScreen/UpdatePanel/BottomButtons"]
+[node name="IgnoreUpdate" type="Button" parent="StartScreen/UpdatePanel/BottomButtons" unique_id=1310327415]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "BUT_IGN"
 
-[node name="UpdateIntro" type="Label" parent="StartScreen/UpdatePanel"]
+[node name="UpdateIntro" type="Label" parent="StartScreen/UpdatePanel" unique_id=599691229]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 33.0
@@ -1674,7 +1710,7 @@ offset_bottom = 161.0
 theme = ExtResource("1")
 text = "UPD_TEXT"
 
-[node name="UpdateText" type="Label" parent="StartScreen/UpdatePanel"]
+[node name="UpdateText" type="Label" parent="StartScreen/UpdatePanel" unique_id=1926109413]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 33.0
@@ -1684,18 +1720,18 @@ offset_bottom = 432.0
 theme = ExtResource("1")
 text = "UPD_TEXT2"
 
-[node name="EditScreen" type="CanvasLayer" parent="."]
+[node name="EditScreen" type="CanvasLayer" parent="." unique_id=868319682]
 unique_name_in_owner = true
 visible = false
 script = ExtResource("8")
 
-[node name="Panel" type="Panel" parent="EditScreen"]
+[node name="Panel" type="Panel" parent="EditScreen" unique_id=758752301]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme = ExtResource("1")
 
-[node name="GridObservations" type="GridContainer" parent="EditScreen/Panel"]
+[node name="GridObservations" type="GridContainer" parent="EditScreen/Panel" unique_id=1509838541]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -1710,40 +1746,40 @@ grow_horizontal = 2
 grow_vertical = 2
 columns = 3
 
-[node name="AcronymLabel" type="Label" parent="EditScreen/Panel/GridObservations"]
+[node name="AcronymLabel" type="Label" parent="EditScreen/Panel/GridObservations" unique_id=913019138]
 layout_mode = 2
 text = "ACR"
 
-[node name="AcronymLabel2" type="Label" parent="EditScreen/Panel/GridObservations"]
+[node name="AcronymLabel2" type="Label" parent="EditScreen/Panel/GridObservations" unique_id=332726171]
 layout_mode = 2
 text = "DESC"
 
-[node name="AcronymLabel3" type="Label" parent="EditScreen/Panel/GridObservations"]
+[node name="AcronymLabel3" type="Label" parent="EditScreen/Panel/GridObservations" unique_id=1819642751]
 layout_mode = 2
 text = "EXP"
 
-[node name="1AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="1AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=1917552260]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "O"
 max_length = 3
 
-[node name="1ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="1ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=1236990182]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "On Task"
 expand_to_text_length = true
 
-[node name="1ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="1ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=563487887]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "The pupil is on task"
 
-[node name="2AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="2AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=1611385465]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
@@ -1751,21 +1787,21 @@ text = "L"
 max_length = 3
 expand_to_text_length = true
 
-[node name="2ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="2ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=964507404]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Looking"
 expand_to_text_length = true
 
-[node name="2ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="2ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=1393277204]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = " The pupil is looking around in a distracted manner or is staring into the distance"
 
-[node name="3AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="3AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=975268032]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
@@ -1773,63 +1809,63 @@ text = "D"
 max_length = 3
 expand_to_text_length = true
 
-[node name="3ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="3ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=783342204]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Distracting"
 expand_to_text_length = true
 
-[node name="3ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="3ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=2059157876]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "The pupil is distracting other pupils or talking to them"
 
-[node name="4AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="4AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=22952354]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "W"
 max_length = 3
 
-[node name="4ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="4ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=1350207941]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Walking"
 expand_to_text_length = true
 
-[node name="4ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="4ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=1303328338]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "The pupil is walking through the class"
 
-[node name="5AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="5AcronymE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=1682575420]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "O"
 max_length = 3
 
-[node name="5ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="5ItemE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=1432208672]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Other"
 expand_to_text_length = true
 
-[node name="5ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations"]
+[node name="5ExplanationE" type="LineEdit" parent="EditScreen/Panel/GridObservations" unique_id=1059933451]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "The pupil is otherwise distracted and not on task"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="EditScreen/Panel"]
+[node name="HBoxContainer" type="HBoxContainer" parent="EditScreen/Panel" unique_id=1638832141]
 layout_mode = 1
 offset_left = 474.0
 offset_top = 516.0
@@ -1837,27 +1873,27 @@ offset_right = 882.0
 offset_bottom = 560.0
 alignment = 1
 
-[node name="CancelButton" type="Button" parent="EditScreen/Panel/HBoxContainer"]
+[node name="CancelButton" type="Button" parent="EditScreen/Panel/HBoxContainer" unique_id=1217532708]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "BUT_CANCEL"
 
-[node name="OKButton" type="Button" parent="EditScreen/Panel/HBoxContainer"]
+[node name="OKButton" type="Button" parent="EditScreen/Panel/HBoxContainer" unique_id=115521900]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "OK"
 
-[node name="ClearAll" type="Button" parent="EditScreen/Panel/HBoxContainer"]
+[node name="ClearAll" type="Button" parent="EditScreen/Panel/HBoxContainer" unique_id=1632092744]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "BUT_CLEAR"
 
-[node name="ObservationWindow" type="CanvasLayer" parent="."]
+[node name="ObservationWindow" type="CanvasLayer" parent="." unique_id=217803681]
 unique_name_in_owner = true
 visible = false
 script = ExtResource("7")
 
-[node name="Panel" type="Panel" parent="ObservationWindow"]
+[node name="Panel" type="Panel" parent="ObservationWindow" unique_id=1686046283]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -1866,7 +1902,7 @@ offset_bottom = -1.0
 theme = ExtResource("1")
 theme_override_styles/panel = SubResource("7")
 
-[node name="BehaviourButtons" type="HBoxContainer" parent="ObservationWindow/Panel"]
+[node name="BehaviourButtons" type="HBoxContainer" parent="ObservationWindow/Panel" unique_id=2009388990]
 layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
@@ -1877,37 +1913,37 @@ offset_top = 51.0
 offset_right = 506.0
 offset_bottom = 91.0
 
-[node name="BehaviourOne" type="Button" parent="ObservationWindow/Panel/BehaviourButtons"]
+[node name="BehaviourOne" type="Button" parent="ObservationWindow/Panel/BehaviourButtons" unique_id=826134901]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Acronym1"
 
-[node name="BehaviourTwo" type="Button" parent="ObservationWindow/Panel/BehaviourButtons"]
+[node name="BehaviourTwo" type="Button" parent="ObservationWindow/Panel/BehaviourButtons" unique_id=439690809]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Acronym1"
 
-[node name="BehaviourThree" type="Button" parent="ObservationWindow/Panel/BehaviourButtons"]
+[node name="BehaviourThree" type="Button" parent="ObservationWindow/Panel/BehaviourButtons" unique_id=30324973]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Acronym1"
 
-[node name="BehaviourFour" type="Button" parent="ObservationWindow/Panel/BehaviourButtons"]
+[node name="BehaviourFour" type="Button" parent="ObservationWindow/Panel/BehaviourButtons" unique_id=1891146083]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Acronym1"
 
-[node name="BehaviourFive" type="Button" parent="ObservationWindow/Panel/BehaviourButtons"]
+[node name="BehaviourFive" type="Button" parent="ObservationWindow/Panel/BehaviourButtons" unique_id=1185721489]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Acronym1"
 
-[node name="BehaviourShortcuts" type="HBoxContainer" parent="ObservationWindow/Panel"]
+[node name="BehaviourShortcuts" type="HBoxContainer" parent="ObservationWindow/Panel" unique_id=771261432]
 layout_mode = 0
 offset_left = 240.0
 offset_top = 295.0
@@ -1915,7 +1951,7 @@ offset_right = 1146.0
 offset_bottom = 335.0
 theme_override_constants/separation = 145
 
-[node name="KeyOne" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts"]
+[node name="KeyOne" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts" unique_id=656925914]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1923,7 +1959,7 @@ texture_normal = ExtResource("7_sqqhh")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="KeyTwo" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts"]
+[node name="KeyTwo" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts" unique_id=269917297]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1931,7 +1967,7 @@ texture_normal = ExtResource("8_sqqhh")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="KeyThree" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts"]
+[node name="KeyThree" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts" unique_id=406619274]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1939,7 +1975,7 @@ texture_normal = ExtResource("9_qx06n")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="KeyFour" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts"]
+[node name="KeyFour" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts" unique_id=1728757090]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1947,7 +1983,7 @@ texture_normal = ExtResource("10_q556m")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="KeyFive" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts"]
+[node name="KeyFive" type="TextureButton" parent="ObservationWindow/Panel/BehaviourShortcuts" unique_id=1053108271]
 custom_minimum_size = Vector2(35, 35)
 layout_mode = 2
 disabled = true
@@ -1955,44 +1991,44 @@ texture_normal = ExtResource("11_0dp34")
 ignore_texture_size = true
 stretch_mode = 5
 
-[node name="BehaviourTitles" type="HBoxContainer" parent="ObservationWindow/Panel"]
+[node name="BehaviourTitles" type="HBoxContainer" parent="ObservationWindow/Panel" unique_id=1965052600]
 layout_mode = 0
 offset_left = 240.0
 offset_top = 330.0
 offset_right = 1146.0
 offset_bottom = 370.0
 
-[node name="BTitle1" type="Label" parent="ObservationWindow/Panel/BehaviourTitles"]
+[node name="BTitle1" type="Label" parent="ObservationWindow/Panel/BehaviourTitles" unique_id=746553340]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Title1"
 
-[node name="BTitle2" type="Label" parent="ObservationWindow/Panel/BehaviourTitles"]
+[node name="BTitle2" type="Label" parent="ObservationWindow/Panel/BehaviourTitles" unique_id=1957049917]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Title2"
 
-[node name="BTitle3" type="Label" parent="ObservationWindow/Panel/BehaviourTitles"]
+[node name="BTitle3" type="Label" parent="ObservationWindow/Panel/BehaviourTitles" unique_id=17659015]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Title3"
 
-[node name="BTitle4" type="Label" parent="ObservationWindow/Panel/BehaviourTitles"]
+[node name="BTitle4" type="Label" parent="ObservationWindow/Panel/BehaviourTitles" unique_id=1798967470]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Title4"
 
-[node name="BTitle5" type="Label" parent="ObservationWindow/Panel/BehaviourTitles"]
+[node name="BTitle5" type="Label" parent="ObservationWindow/Panel/BehaviourTitles" unique_id=1437411209]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "Title5"
 
-[node name="TimeRemaining" type="Label" parent="ObservationWindow/Panel"]
+[node name="TimeRemaining" type="Label" parent="ObservationWindow/Panel" unique_id=30640284]
 layout_mode = 0
 offset_left = 656.0
 offset_top = 100.0
@@ -2001,7 +2037,7 @@ offset_bottom = 134.0
 theme = ExtResource("1")
 text = "20"
 
-[node name="DescriptorTime" type="Label" parent="ObservationWindow/Panel"]
+[node name="DescriptorTime" type="Label" parent="ObservationWindow/Panel" unique_id=2142647043]
 layout_mode = 0
 offset_left = 712.0
 offset_top = 100.0
@@ -2010,7 +2046,7 @@ offset_bottom = 134.0
 theme = ExtResource("1")
 text = "SEC_REM"
 
-[node name="Button" type="Button" parent="ObservationWindow/Panel"]
+[node name="Button" type="Button" parent="ObservationWindow/Panel" unique_id=1081907084]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -2025,7 +2061,7 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "BUT_STOPEAR"
 
-[node name="TimerBar" type="ProgressBar" parent="ObservationWindow/Panel"]
+[node name="TimerBar" type="ProgressBar" parent="ObservationWindow/Panel" unique_id=2143365231]
 layout_mode = 0
 offset_left = 462.0
 offset_top = 144.0
@@ -2038,7 +2074,7 @@ value = 20.0
 rounded = true
 script = ExtResource("10")
 
-[node name="DescriptorBox" type="HBoxContainer" parent="ObservationWindow/Panel"]
+[node name="DescriptorBox" type="HBoxContainer" parent="ObservationWindow/Panel" unique_id=2032966136]
 layout_mode = 0
 offset_left = 390.0
 offset_top = 441.0
@@ -2046,29 +2082,29 @@ offset_right = 995.0
 offset_bottom = 481.0
 alignment = 1
 
-[node name="ObservationsRemaining" type="Label" parent="ObservationWindow/Panel/DescriptorBox"]
+[node name="ObservationsRemaining" type="Label" parent="ObservationWindow/Panel/DescriptorBox" unique_id=1183744440]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "Remaining"
 
-[node name="ObservationsSlash" type="Label" parent="ObservationWindow/Panel/DescriptorBox"]
+[node name="ObservationsSlash" type="Label" parent="ObservationWindow/Panel/DescriptorBox" unique_id=373423513]
 layout_mode = 2
 theme = ExtResource("1")
 text = "/"
 
-[node name="ObservationsTotal" type="Label" parent="ObservationWindow/Panel/DescriptorBox"]
+[node name="ObservationsTotal" type="Label" parent="ObservationWindow/Panel/DescriptorBox" unique_id=249682749]
 unique_name_in_owner = true
 layout_mode = 2
 theme = ExtResource("1")
 text = "ObservationsTotal"
 
-[node name="ObservationsDescriptor" type="Label" parent="ObservationWindow/Panel/DescriptorBox"]
+[node name="ObservationsDescriptor" type="Label" parent="ObservationWindow/Panel/DescriptorBox" unique_id=1493518769]
 layout_mode = 2
 theme = ExtResource("1")
 text = "INT_REM"
 
-[node name="ProgressBar" type="ProgressBar" parent="ObservationWindow/Panel"]
+[node name="ProgressBar" type="ProgressBar" parent="ObservationWindow/Panel" unique_id=232880301]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -2082,25 +2118,25 @@ grow_vertical = 0
 step = 1.0
 script = ExtResource("11")
 
-[node name="TwentySecondTimer" type="Timer" parent="ObservationWindow"]
+[node name="TwentySecondTimer" type="Timer" parent="ObservationWindow" unique_id=1410998802]
 unique_name_in_owner = true
 wait_time = 20.0
 
-[node name="AudioPlayer" type="AudioStreamPlayer2D" parent="ObservationWindow"]
+[node name="AudioPlayer" type="AudioStreamPlayer2D" parent="ObservationWindow" unique_id=1651669306]
 
-[node name="Results" type="CanvasLayer" parent="."]
+[node name="Results" type="CanvasLayer" parent="." unique_id=2043898748]
 unique_name_in_owner = true
 visible = false
 script = ExtResource("9")
 
-[node name="Panel" type="Panel" parent="Results"]
+[node name="Panel" type="Panel" parent="Results" unique_id=795468322]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme = ExtResource("1")
 theme_override_styles/panel = SubResource("8")
 
-[node name="ResultMenu" type="HBoxContainer" parent="Results/Panel"]
+[node name="ResultMenu" type="HBoxContainer" parent="Results/Panel" unique_id=1005585751]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 647.0
@@ -2108,25 +2144,25 @@ offset_top = 644.0
 offset_right = 1189.0
 offset_bottom = 684.0
 
-[node name="BackMainMenu" type="Button" parent="Results/Panel/ResultMenu"]
+[node name="BackMainMenu" type="Button" parent="Results/Panel/ResultMenu" unique_id=1958141855]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "BUT_RESTART"
 
-[node name="EditReport" type="Button" parent="Results/Panel/ResultMenu"]
+[node name="EditReport" type="Button" parent="Results/Panel/ResultMenu" unique_id=236478504]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "BUT_EDIT_RESULT"
 
-[node name="SaveReport" type="Button" parent="Results/Panel/ResultMenu"]
+[node name="SaveReport" type="Button" parent="Results/Panel/ResultMenu" unique_id=1335571613]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 text = "BUT_SAVEPNG"
 
-[node name="FullResult" type="Label" parent="Results/Panel"]
+[node name="FullResult" type="Label" parent="Results/Panel" unique_id=1448505381]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 137.0
@@ -2139,7 +2175,7 @@ Or does text-wrap work?
 Can I get integers in? Must be able to, concatenate."
 autowrap_mode = 3
 
-[node name="GridContainer" type="GridContainer" parent="Results/Panel"]
+[node name="GridContainer" type="GridContainer" parent="Results/Panel" unique_id=1160600774]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -2154,67 +2190,67 @@ grow_horizontal = 2
 grow_vertical = 2
 columns = 2
 
-[node name="ObsTitle1" type="Label" parent="Results/Panel/GridContainer"]
+[node name="ObsTitle1" type="Label" parent="Results/Panel/GridContainer" unique_id=169710688]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = SubResource("12")
 text = "Item1"
 
-[node name="ObsBar1" type="ProgressBar" parent="Results/Panel/GridContainer"]
+[node name="ObsBar1" type="ProgressBar" parent="Results/Panel/GridContainer" unique_id=690474181]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 step = 1.0
 
-[node name="ObsTitle2" type="Label" parent="Results/Panel/GridContainer"]
+[node name="ObsTitle2" type="Label" parent="Results/Panel/GridContainer" unique_id=1947180924]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = SubResource("12")
 text = "Item2"
 
-[node name="ObsBar2" type="ProgressBar" parent="Results/Panel/GridContainer"]
+[node name="ObsBar2" type="ProgressBar" parent="Results/Panel/GridContainer" unique_id=1566384801]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 step = 1.0
 
-[node name="ObsTitle3" type="Label" parent="Results/Panel/GridContainer"]
+[node name="ObsTitle3" type="Label" parent="Results/Panel/GridContainer" unique_id=284463193]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = SubResource("12")
 text = "Item3"
 
-[node name="ObsBar3" type="ProgressBar" parent="Results/Panel/GridContainer"]
+[node name="ObsBar3" type="ProgressBar" parent="Results/Panel/GridContainer" unique_id=897612951]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 step = 1.0
 
-[node name="ObsTitle4" type="Label" parent="Results/Panel/GridContainer"]
+[node name="ObsTitle4" type="Label" parent="Results/Panel/GridContainer" unique_id=1692155891]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = SubResource("12")
 text = "Item4"
 
-[node name="ObsBar4" type="ProgressBar" parent="Results/Panel/GridContainer"]
+[node name="ObsBar4" type="ProgressBar" parent="Results/Panel/GridContainer" unique_id=333464082]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 step = 1.0
 
-[node name="ObsTitle5" type="Label" parent="Results/Panel/GridContainer"]
+[node name="ObsTitle5" type="Label" parent="Results/Panel/GridContainer" unique_id=329897568]
 unique_name_in_owner = true
 layout_mode = 2
 theme_override_fonts/font = SubResource("12")
 text = "Item5"
 
-[node name="ObsBar5" type="ProgressBar" parent="Results/Panel/GridContainer"]
+[node name="ObsBar5" type="ProgressBar" parent="Results/Panel/GridContainer" unique_id=851864220]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 step = 1.0
 
-[node name="EditPanel" type="Panel" parent="Results/Panel"]
+[node name="EditPanel" type="Panel" parent="Results/Panel" unique_id=1932883739]
 unique_name_in_owner = true
 visible = false
 layout_mode = 0
@@ -2223,7 +2259,7 @@ offset_top = 68.0
 offset_right = 1260.0
 offset_bottom = 620.0
 
-[node name="EditResult" type="TextEdit" parent="Results/Panel"]
+[node name="EditResult" type="TextEdit" parent="Results/Panel" unique_id=1289204460]
 unique_name_in_owner = true
 visible = false
 layout_mode = 0
@@ -2233,7 +2269,7 @@ offset_right = 1248.0
 offset_bottom = 608.0
 wrap_mode = 1
 
-[node name="EditMenu" type="HBoxContainer" parent="Results/Panel"]
+[node name="EditMenu" type="HBoxContainer" parent="Results/Panel" unique_id=1867201600]
 unique_name_in_owner = true
 visible = false
 layout_mode = 0
@@ -2242,20 +2278,20 @@ offset_top = 626.0
 offset_right = 1264.0
 offset_bottom = 669.0
 
-[node name="CancelEdit" type="Button" parent="Results/Panel/EditMenu"]
+[node name="CancelEdit" type="Button" parent="Results/Panel/EditMenu" unique_id=1753065365]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "BUT_CANCEL_EDIT"
 
-[node name="SaveEdit" type="Button" parent="Results/Panel/EditMenu"]
+[node name="SaveEdit" type="Button" parent="Results/Panel/EditMenu" unique_id=1009185847]
 layout_mode = 2
 size_flags_horizontal = 3
 text = "BUT_SAVE_EDIT"
 
-[node name="TopMenuBar" type="CanvasLayer" parent="."]
+[node name="TopMenuBar" type="CanvasLayer" parent="." unique_id=938063394]
 unique_name_in_owner = true
 
-[node name="Topbar" type="VBoxContainer" parent="TopMenuBar"]
+[node name="Topbar" type="VBoxContainer" parent="TopMenuBar" unique_id=1679406337]
 custom_minimum_size = Vector2(0, 60)
 anchors_preset = 10
 anchor_right = 1.0
@@ -2263,12 +2299,12 @@ offset_bottom = 60.0
 grow_horizontal = 2
 size_flags_horizontal = 3
 
-[node name="Panel" type="Panel" parent="TopMenuBar/Topbar"]
+[node name="Panel" type="Panel" parent="TopMenuBar/Topbar" unique_id=1416780516]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_lu4qr")
 
-[node name="TopOverview" type="Label" parent="TopMenuBar/Topbar/Panel"]
+[node name="TopOverview" type="Label" parent="TopMenuBar/Topbar/Panel" unique_id=1579454654]
 unique_name_in_owner = true
 visible = false
 layout_mode = 0
@@ -2281,7 +2317,7 @@ text = "Time Sampling Observation of XXX, observed by XXX during XXX."
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="Sidebar" type="HBoxContainer" parent="TopMenuBar"]
+[node name="Sidebar" type="HBoxContainer" parent="TopMenuBar" unique_id=708674954]
 anchors_preset = 9
 anchor_bottom = 1.0
 offset_top = 60.0
@@ -2289,30 +2325,30 @@ offset_right = 120.0
 grow_vertical = 2
 size_flags_vertical = 3
 
-[node name="Panel" type="Panel" parent="TopMenuBar/Sidebar"]
+[node name="Panel" type="Panel" parent="TopMenuBar/Sidebar" unique_id=372374838]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_e43b2")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="TopMenuBar/Sidebar/Panel"]
+[node name="VBoxContainer" type="VBoxContainer" parent="TopMenuBar/Sidebar/Panel" unique_id=1948796625]
 layout_mode = 0
 offset_right = 120.0
 offset_bottom = 660.0
 theme_override_constants/separation = 0
 
-[node name="OneInstrPanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer"]
+[node name="OneInstrPanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer" unique_id=1637741233]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(120, 120)
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_musqq")
 
-[node name="Noun-manual-241665" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/OneInstrPanel"]
+[node name="Noun-manual-241665" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/OneInstrPanel" unique_id=1180771831]
 position = Vector2(59, 58)
 scale = Vector2(0.04, 0.04)
 texture = ExtResource("12_p3r6q")
 
-[node name="Instructions" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/OneInstrPanel"]
+[node name="Instructions" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/OneInstrPanel" unique_id=2120922723]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -2331,19 +2367,19 @@ theme_override_font_sizes/font_size = 14
 text = "LAB_INSTR"
 horizontal_alignment = 1
 
-[node name="TwoNamesPanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer"]
+[node name="TwoNamesPanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer" unique_id=772763959]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 120)
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_musqq")
 
-[node name="Noun-input-field-104354" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/TwoNamesPanel"]
+[node name="Noun-input-field-104354" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/TwoNamesPanel" unique_id=1713066923]
 position = Vector2(60, 59)
 scale = Vector2(0.04, 0.04)
 texture = ExtResource("12_vtqql")
 
-[node name="Names" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/TwoNamesPanel"]
+[node name="Names" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/TwoNamesPanel" unique_id=1558579238]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -2362,19 +2398,19 @@ theme_override_font_sizes/font_size = 14
 text = "LAB_NAMES"
 horizontal_alignment = 1
 
-[node name="ThreeConfigPanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer"]
+[node name="ThreeConfigPanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer" unique_id=198002851]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 120)
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_musqq")
 
-[node name="Noun-settings-56313" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/ThreeConfigPanel"]
+[node name="Noun-settings-56313" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/ThreeConfigPanel" unique_id=1051178621]
 position = Vector2(59, 60)
 scale = Vector2(0.04, 0.04)
 texture = ExtResource("14_3qsiq")
 
-[node name="Configure" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/ThreeConfigPanel"]
+[node name="Configure" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/ThreeConfigPanel" unique_id=1852375895]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -2393,19 +2429,19 @@ theme_override_font_sizes/font_size = 14
 text = "LAB_CONFIG"
 horizontal_alignment = 1
 
-[node name="FourObservePanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer"]
+[node name="FourObservePanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer" unique_id=1181599165]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 120)
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_musqq")
 
-[node name="Noun-glasses-56317" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/FourObservePanel"]
+[node name="Noun-glasses-56317" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/FourObservePanel" unique_id=85045256]
 position = Vector2(59, 56)
 scale = Vector2(0.04, 0.04)
 texture = ExtResource("15_7087c")
 
-[node name="Observe" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/FourObservePanel"]
+[node name="Observe" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/FourObservePanel" unique_id=18731076]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -2424,19 +2460,19 @@ theme_override_font_sizes/font_size = 14
 text = "LAB_OBS"
 horizontal_alignment = 1
 
-[node name="FiveResultsPanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer"]
+[node name="FiveResultsPanel" type="Panel" parent="TopMenuBar/Sidebar/Panel/VBoxContainer" unique_id=931030158]
 unique_name_in_owner = true
 custom_minimum_size = Vector2(0, 120)
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_styles/panel = SubResource("StyleBoxFlat_musqq")
 
-[node name="Noun-file-59659" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/FiveResultsPanel"]
+[node name="Noun-file-59659" type="Sprite2D" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/FiveResultsPanel" unique_id=843603194]
 position = Vector2(60, 56)
 scale = Vector2(0.04, 0.04)
 texture = ExtResource("16_do8p6")
 
-[node name="Results" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/FiveResultsPanel"]
+[node name="Results" type="Label" parent="TopMenuBar/Sidebar/Panel/VBoxContainer/FiveResultsPanel" unique_id=1307686025]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -2455,14 +2491,14 @@ theme_override_font_sizes/font_size = 14
 text = "LAB_RESULTS"
 horizontal_alignment = 1
 
-[node name="AppMenuBar" type="MenuBar" parent="."]
+[node name="AppMenuBar" type="MenuBar" parent="." unique_id=1236239523]
 visible = false
 offset_left = 130.0
 offset_top = 68.0
 offset_right = 1253.0
 offset_bottom = 109.0
 
-[node name="FileMenu" type="PopupMenu" parent="AppMenuBar"]
+[node name="FileMenu" type="PopupMenu" parent="AppMenuBar" unique_id=1448834765]
 title = "File"
 item_count = 4
 item_0/text = "Reset"
@@ -2474,23 +2510,23 @@ item_2/id = 2
 item_3/text = "Settings"
 item_3/id = 3
 
-[node name="SettingsMenu" type="CanvasLayer" parent="."]
+[node name="SettingsMenu" type="CanvasLayer" parent="." unique_id=809514208]
 visible = false
 
-[node name="FadeOut" type="Panel" parent="SettingsMenu"]
+[node name="FadeOut" type="Panel" parent="SettingsMenu" unique_id=1276731654]
 offset_left = -1.0
 offset_top = -1.0
 offset_right = 1280.0
 offset_bottom = 720.0
 
-[node name="SettingsPanel" type="Panel" parent="SettingsMenu"]
+[node name="SettingsPanel" type="Panel" parent="SettingsMenu" unique_id=1049819247]
 offset_left = 63.0
 offset_top = 81.0
 offset_right = 1218.0
 offset_bottom = 679.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_sqqhh")
 
-[node name="CloseSettingsMenu" type="Button" parent="SettingsMenu"]
+[node name="CloseSettingsMenu" type="Button" parent="SettingsMenu" unique_id=1755200230]
 offset_left = 1168.0
 offset_top = 96.0
 offset_right = 1199.0
@@ -2498,7 +2534,7 @@ offset_bottom = 127.0
 theme = ExtResource("1")
 text = "X"
 
-[node name="TestSound" type="Button" parent="SettingsMenu"]
+[node name="TestSound" type="Button" parent="SettingsMenu" unique_id=712285630]
 offset_left = 701.5
 offset_top = 591.5
 offset_right = 948.5
@@ -2507,25 +2543,25 @@ size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "BUT_TEST_SND"
 
-[node name="AudioPlay" type="AudioStreamPlayer2D" parent="SettingsMenu"]
+[node name="AudioPlay" type="AudioStreamPlayer2D" parent="SettingsMenu" unique_id=236622581]
 
-[node name="AboutMenu" type="CanvasLayer" parent="."]
+[node name="AboutMenu" type="CanvasLayer" parent="." unique_id=165207897]
 visible = false
 
-[node name="FadeOut" type="Panel" parent="AboutMenu"]
+[node name="FadeOut" type="Panel" parent="AboutMenu" unique_id=1038385292]
 offset_left = -1.0
 offset_top = -1.0
 offset_right = 1280.0
 offset_bottom = 720.0
 
-[node name="AboutPanel" type="Panel" parent="AboutMenu"]
+[node name="AboutPanel" type="Panel" parent="AboutMenu" unique_id=537977253]
 offset_left = 256.0
 offset_top = 81.0
 offset_right = 1024.0
 offset_bottom = 679.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_sqqhh")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="AboutMenu"]
+[node name="RichTextLabel" type="RichTextLabel" parent="AboutMenu" unique_id=255167984]
 offset_left = 446.0
 offset_top = 303.0
 offset_right = 833.0
@@ -2536,7 +2572,7 @@ text = "TITLE"
 scroll_active = false
 horizontal_alignment = 1
 
-[node name="VersionLabel" type="Label" parent="AboutMenu"]
+[node name="VersionLabel" type="Label" parent="AboutMenu" unique_id=424707563]
 offset_left = 512.0
 offset_top = 342.0
 offset_right = 768.0
@@ -2545,12 +2581,12 @@ theme = ExtResource("1")
 text = "Version XXX"
 horizontal_alignment = 1
 
-[node name="MainIcon" type="Sprite2D" parent="AboutMenu"]
+[node name="MainIcon" type="Sprite2D" parent="AboutMenu" unique_id=1657168591]
 position = Vector2(640, 203)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("12")
 
-[node name="CloseAboutMenu" type="Button" parent="AboutMenu"]
+[node name="CloseAboutMenu" type="Button" parent="AboutMenu" unique_id=1626663248]
 offset_left = 976.0
 offset_top = 96.0
 offset_right = 1007.0
@@ -2558,13 +2594,13 @@ offset_bottom = 127.0
 theme = ExtResource("1")
 text = "X"
 
-[node name="ManualSection" type="Control" parent="AboutMenu"]
+[node name="ManualSection" type="Control" parent="AboutMenu" unique_id=1851975117]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="Manual" type="Button" parent="AboutMenu/ManualSection"]
+[node name="Manual" type="Button" parent="AboutMenu/ManualSection" unique_id=2081344628]
 layout_mode = 0
 offset_left = 776.0
 offset_top = 472.0
@@ -2574,12 +2610,12 @@ size_flags_horizontal = 3
 theme = ExtResource("1")
 text = "BUT_MAN"
 
-[node name="Manual-black" type="Sprite2D" parent="AboutMenu/ManualSection"]
+[node name="Manual-black" type="Sprite2D" parent="AboutMenu/ManualSection" unique_id=866287200]
 position = Vector2(352, 474)
 scale = Vector2(0.3, 0.3)
 texture = ExtResource("21_qx06n")
 
-[node name="ManualLabel" type="RichTextLabel" parent="AboutMenu/ManualSection"]
+[node name="ManualLabel" type="RichTextLabel" parent="AboutMenu/ManualSection" unique_id=1954972032]
 layout_mode = 0
 offset_left = 392.0
 offset_top = 447.0
@@ -2590,17 +2626,17 @@ bbcode_enabled = true
 text = "[b]Read the manual[/b]
 Go online to read the detailed user manual on how to utilise the TSF."
 
-[node name="Line2D" type="Line2D" parent="AboutMenu/ManualSection"]
+[node name="Line2D" type="Line2D" parent="AboutMenu/ManualSection" unique_id=993797243]
 position = Vector2(0, 48)
 points = PackedVector2Array(320, 480, 960, 480)
 closed = true
 width = 1.0
 default_color = Color(0, 0, 0, 1)
 
-[node name="InstructionScreen" type="CanvasLayer" parent="."]
+[node name="InstructionScreen" type="CanvasLayer" parent="." unique_id=1922891088]
 unique_name_in_owner = true
 
-[node name="FadeOut" type="Panel" parent="InstructionScreen"]
+[node name="FadeOut" type="Panel" parent="InstructionScreen" unique_id=1767482616]
 offset_left = -1.0
 offset_top = 59.0
 offset_right = 1280.0
@@ -2608,19 +2644,19 @@ offset_bottom = 780.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="InstructionPanel" type="Panel" parent="InstructionScreen"]
+[node name="InstructionPanel" type="Panel" parent="InstructionScreen" unique_id=134308443]
 offset_left = 256.0
 offset_top = 80.0
 offset_right = 1024.0
 offset_bottom = 686.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_sqqhh")
 
-[node name="MainIcon" type="Sprite2D" parent="InstructionScreen/InstructionPanel"]
+[node name="MainIcon" type="Sprite2D" parent="InstructionScreen/InstructionPanel" unique_id=1773618405]
 position = Vector2(384, 120)
 scale = Vector2(0.2, 0.2)
 texture = ExtResource("12")
 
-[node name="InstructionContainer" type="VBoxContainer" parent="InstructionScreen/InstructionPanel"]
+[node name="InstructionContainer" type="VBoxContainer" parent="InstructionScreen/InstructionPanel" unique_id=1133155395]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -2634,7 +2670,7 @@ offset_bottom = 241.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Instructions" type="RichTextLabel" parent="InstructionScreen/InstructionPanel/InstructionContainer"]
+[node name="Instructions" type="RichTextLabel" parent="InstructionScreen/InstructionPanel/InstructionContainer" unique_id=1894474848]
 layout_mode = 2
 size_flags_vertical = 3
 theme = ExtResource("1")
@@ -2648,12 +2684,12 @@ text = "INSTRUC"
 scroll_active = false
 autowrap_mode = 2
 
-[node name="InsOkButton" type="Button" parent="InstructionScreen/InstructionPanel/InstructionContainer"]
+[node name="InsOkButton" type="Button" parent="InstructionScreen/InstructionPanel/InstructionContainer" unique_id=1297729545]
 layout_mode = 2
 theme = ExtResource("1")
 text = "OK"
 
-[node name="ShowNextTimeButton" type="CheckButton" parent="InstructionScreen/InstructionPanel"]
+[node name="ShowNextTimeButton" type="CheckButton" parent="InstructionScreen/InstructionPanel" unique_id=299164457]
 unique_name_in_owner = true
 layout_mode = 0
 offset_left = 32.0
@@ -2661,7 +2697,7 @@ offset_top = 560.0
 offset_right = 76.0
 offset_bottom = 584.0
 
-[node name="NextTimeLabel" type="Label" parent="InstructionScreen/InstructionPanel"]
+[node name="NextTimeLabel" type="Label" parent="InstructionScreen/InstructionPanel" unique_id=570841958]
 layout_mode = 0
 offset_left = 80.0
 offset_top = 560.0
