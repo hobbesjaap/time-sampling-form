@@ -1,37 +1,37 @@
 keys,en,nl
-INSTRUC,"The [b]Time Sampling Form[/b] is a guided observation tool. You set the length of your observation in minutes. Every 20 seconds, you click the button that corresponds with the behaviour you observe at that time. \n\nThe buttons to select the observed behaviour will be visible in the final 5 seconds of each 20 second interval. \n\nFor first time users: It is recommended to do a one-minute trial to gain familiarity with the system. I hope you find this tool useful!",Het [b]Tijdsteekproef Formulier[/b].
-TITLE,Time Sampling Form,Tijdsteekproef Formulier
-WHO,Who are you observing? (First name),Wie
-COMPLETE,You must complete all fields below!,Compleet
-YOU,What is your name?,Jij bent
-LESSON,What Activity/Lesson are you observing?,Les
-INSTR_OBS,How long will you observe for? (in minutes),x
-OBS_ITEMS,Observation Items,x
-ACR,Acronym,x
-DESC,Descriptor,x
-EXP,Explanation,x
-BUT_MAN,Manual,x
-BUT_EDIT_ITM,Edit Items,x
-BUT_EDIT_NM,Edit Names,x
-BUT_EDIT_RESULT,Edit Report,x
-BUT_STRT,Start,x
-BUT_CANCEL_EDIT,Cancel,x
-BUT_SAVE_EDIT,Save,x
-UPD_TITLE,An Update is available!,x
-UPD_TEXT,You are currently using version XX. The latest version available is XX. Version changes are:,x
-UPD_TEXT2,text,x
-BUT_DWNLD,Go to Download Page,x
-BUT_IGN,Ignore Update,x
-BUT_CLEAR,Clear All,x
-BUT_CANCEL,Cancel,x
-INT_REM,intervals remaining,x
-BUT_STOPEAR,Stop Early,x
-SEC_REM,Seconds remaining,x
-BUT_RESTART,Restart,x
-BUT_SAVEPNG,Save Report as PNG,x
-LAB_INSTR,Instructions,x
-LAB_NAMES,Names,x
-LAB_CONFIG,Configure,x
-LAB_OBS,Observe,x
-LAB_RESULTS,Results,x
-BUT_TEST_SND,Test Audio,
+INSTRUC,"The [b]Time Sampling Form[/b] is a guided observation tool. You set the length of your observation in minutes. Every 20 seconds, you click the button that corresponds with the behaviour you observe at that time. \n\nThe buttons to select the observed behaviour will be visible in the final 5 seconds of each 20 second interval. \n\nFor first time users: It is recommended to do a one-minute trial to gain familiarity with the system. I hope you find this tool useful!",Met het [b]tijdsteekproefformulier[/b] kun je gedrag observeren. Stel eerst in hoeveel minuten je wilt observeren. Klik elke 20 seconden op de knop die past bij het gedrag dat je op dat moment ziet.\n\nDe knoppen zijn alleen zichtbaar tijdens de laatste 5 seconden van elk interval van 20 seconden.\n\nGebruik je dit formulier voor het eerst? Probeer het dan eerst een minuut uit om ermee vertrouwd te raken. Veel succes!
+TITLE,Time Sampling Form,Tijdsteekproefformulier
+WHO,Who are you observing? (First name),Wie observeer je? (voornaam)
+COMPLETE,You must complete all fields below!,Vul alle onderstaande velden in.
+YOU,What is your name?,Hoe heet je?
+LESSON,What Activity/Lesson are you observing?,Welke activiteit of les observeer je?
+INSTR_OBS,How long will you observe for? (in minutes),Hoe lang wil je observeren? (in minuten)
+OBS_ITEMS,Observation Items,Observatiepunten
+ACR,Acronym,Afkorting
+DESC,Descriptor,Omschrijving
+EXP,Explanation,Toelichting
+BUT_MAN,Manual,Handleiding
+BUT_EDIT_ITM,Edit Items,Observatiepunten bewerken
+BUT_EDIT_NM,Edit Names,Namen bewerken
+BUT_EDIT_RESULT,Edit Report,Verslag bewerken
+BUT_STRT,Start,Starten
+BUT_CANCEL_EDIT,Cancel,Annuleren
+BUT_SAVE_EDIT,Save,Opslaan
+UPD_TITLE,An Update is available!,Er is een update beschikbaar!
+UPD_TEXT,You are currently using version XX. The latest version available is XX. Version changes are:,Je gebruikt versie XX. De nieuwste versie is XX. Dit is er veranderd:
+UPD_TEXT2,text,Tekst
+BUT_DWNLD,Go to Download Page,Naar de downloadpagina
+BUT_IGN,Ignore Update,Update negeren
+BUT_CLEAR,Clear All,Alles wissen
+BUT_CANCEL,Cancel,Annuleren
+INT_REM,intervals remaining,Resterende intervallen
+BUT_STOPEAR,Stop Early,Voortijdig stoppen
+SEC_REM,Seconds remaining,Resterende seconden
+BUT_RESTART,Restart,Opnieuw beginnen
+BUT_SAVEPNG,Save Report as PNG,Verslag opslaan als PNG
+LAB_INSTR,Instructions,Instructies
+LAB_NAMES,Names,Namen
+LAB_CONFIG,Configure,Instellingen
+LAB_OBS,Observe,Observeren
+LAB_RESULTS,Results,Resultaten
+BUT_TEST_SND,Test Audio,Geluid testen
